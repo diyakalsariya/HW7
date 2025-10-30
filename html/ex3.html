@@ -1,0 +1,47 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Exercise 3 – Visited Countries (POST JSON)</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Visited Countries – Send JSON to Server</h2>
+    <p class="small">This will POST JSON to <code class="code">https://thejsway-server.herokuapp.com/api/countries</code> and show the confirmation.</p>
+
+    <div class="row">
+      <div>
+        <label for="yourName">Your Name</label>
+        <input id="yourName" type="text" placeholder="Your name" />
+      </div>
+      <div></div>
+    </div>
+
+    <h3>Add a country</h3>
+    <div class="row">
+      <div>
+        <label for="countryName">Country Name</label>
+        <input id="countryName" type="text" placeholder="e.g., Japan" />
+      </div>
+      <div>
+        <label for="yearVisited">Year Last Visited</label>
+        <input id="yearVisited" type="number" min="1900" max="2100" placeholder="e.g., 2023" />
+      </div>
+    </div>
+    <p><button id="addCountry" class="btn" type="button">Add to List</button></p>
+
+    <table id="countriesTable">
+      <tr><th>Country</th><th>Year</th><th>Remove</th></tr>
+    </table>
+
+    <p><button id="send" class="btn" type="button">Send to Server</button></p>
+    <div id="result" class="notice small"></div>
+
+    <a class="back btn" href="../index.html">← Back to index</a>
+  </div>
+  <script src="../js/ex3.js"></script>
+</body>
+</html>

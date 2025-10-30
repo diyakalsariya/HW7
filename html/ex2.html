@@ -1,0 +1,35 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Exercise 2 – GitHub Profile</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>GitHub Profile Lookup</h2>
+    <div class="row">
+      <div>
+        <label for="login">GitHub Login</label>
+        <input id="login" type="text" placeholder="e.g., brendaneich" />
+      </div>
+      <div style="align-self:end">
+        <button id="lookup" class="btn" type="button">Lookup</button>
+      </div>
+    </div>
+
+    <p id="avatar"></p>
+
+    <table id="profile">
+      <tr><th>Name</th><th>Blog</th><th>Created</th></tr>
+    </table>
+
+    <p class="small notice">Tip: Try logins like <code class="code">brendaneich</code>, <code class="code">douglascrockford</code>, or <code class="code">vjeux</code>.</p>
+
+    <a class="back btn" href="../index.html">← Back to index</a>
+  </div>
+  <script src="../js/ex2.js"></script>
+</body>
+</html>
